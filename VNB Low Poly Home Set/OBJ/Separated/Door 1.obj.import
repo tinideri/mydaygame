@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dknkq6ve6devt"
+path="res://.godot/imported/Door 1.obj-45e7cd3402e86b88cc6a23292536401f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Door 1.obj-45e7cd3402e86b88cc6a23292536401f.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Door 1.obj"
+dest_files=["res://.godot/imported/Door 1.obj-45e7cd3402e86b88cc6a23292536401f.mesh", "res://.godot/imported/Door 1.obj-45e7cd3402e86b88cc6a23292536401f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

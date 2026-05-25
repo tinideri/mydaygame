@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c4gydjv4ghbwh"]
+
+[ext_resource type="Script" uid="uid://dxcu7uealnt4r" path="res://music_player.gd" id="1_6cpxb"]
+[ext_resource type="AudioStream" uid="uid://behnvslw2bnlq" path="res://kontraa-water-afro-pop-music-445661.mp3" id="2_ghq50"]
+
+[node name="Node" type="Node" unique_id=1981202302]
+script = ExtResource("1_6cpxb")
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=930312424]
+stream = ExtResource("2_ghq50")
+autoplay = true

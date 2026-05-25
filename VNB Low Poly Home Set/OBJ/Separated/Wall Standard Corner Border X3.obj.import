@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cfhy4yc1rccqq"
+path="res://.godot/imported/Wall Standard Corner Border X3.obj-5f8caabf1ad66e28b982ad2d88f72d2a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Wall Standard Corner Border X3.obj-5f8caabf1ad66e28b982ad2d88f72d2a.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Wall Standard Corner Border X3.obj"
+dest_files=["res://.godot/imported/Wall Standard Corner Border X3.obj-5f8caabf1ad66e28b982ad2d88f72d2a.mesh", "res://.godot/imported/Wall Standard Corner Border X3.obj-5f8caabf1ad66e28b982ad2d88f72d2a.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://2i7e3k3eqvy2"
+path="res://.godot/imported/Box Ac.obj-bc08ff11729686d96e778197409253cc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Box Ac.obj-bc08ff11729686d96e778197409253cc.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Box Ac.obj"
+dest_files=["res://.godot/imported/Box Ac.obj-bc08ff11729686d96e778197409253cc.mesh", "res://.godot/imported/Box Ac.obj-bc08ff11729686d96e778197409253cc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cbsl4st6txth6"
+path="res://.godot/imported/Simple Curtains Open.obj-5ce74bae3eb5c7e68dff0831d6c9a3ad.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Simple Curtains Open.obj-5ce74bae3eb5c7e68dff0831d6c9a3ad.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Simple Curtains Open.obj"
+dest_files=["res://.godot/imported/Simple Curtains Open.obj-5ce74bae3eb5c7e68dff0831d6c9a3ad.mesh", "res://.godot/imported/Simple Curtains Open.obj-5ce74bae3eb5c7e68dff0831d6c9a3ad.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

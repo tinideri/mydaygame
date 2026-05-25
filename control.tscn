@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://b8m6dt6pv1qu2"]
+
+[ext_resource type="Script" uid="uid://r86ct2fdwbub" path="res://control.gd" id="1_0fbet"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_62e2m"]
+bg_color = Color(0.9810961, 0.8353862, 0.94887584, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qtu10"]
+bg_color = Color(0, 0, 0, 0.2627451)
+
+[node name="Control" type="Control" unique_id=321803845]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_0fbet")
+
+[node name="MainMenu" type="PanelContainer" parent="." unique_id=1613131757]
+layout_mode = 1
+offset_right = 1150.0
+offset_bottom = 650.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_62e2m")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1645077411]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 1.0
+offset_right = 352.0
+offset_bottom = 651.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_qtu10")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=538389542]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer" unique_id=1139273491]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.196, 0.22259998, 1)
+theme_override_font_sizes/font_size = 50
+text = "My Day Game"
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer" unique_id=727342511]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.3647059, 0.27450982, 0.3137255, 1)
+theme_override_font_sizes/font_size = 30
+text = "Tap to start the game "
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1678111198]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 142.0
+offset_right = 295.0
+offset_bottom = 232.0
+theme_override_colors/font_color = Color(0.97, 0.7081, 0.80413, 1)
+theme_override_colors/font_outline_color = Color(0.03137255, 0, 0.5882353, 1)
+theme_override_font_sizes/font_size = 35
+text = "Start "
+
+[node name="Label" type="Label" parent="." unique_id=1537521327]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 563.0
+offset_right = 299.0
+offset_bottom = 650.0
+theme_override_colors/font_color = Color(0.34901962, 0.30588236, 0.34117648, 1)
+theme_override_font_sizes/font_size = 27
+text = "Mariia Tymoshenko
+A00027845"
+
+[node name="Label2" type="Label" parent="." unique_id=1159109075]
+layout_mode = 0
+offset_left = 362.0
+offset_top = 5.0
+offset_right = 2266.0
+offset_bottom = 314.0
+theme_override_colors/font_color = Color(0.34901962, 0.30588236, 0.34117648, 1)
+theme_override_font_sizes/font_size = 35
+text = "This is a game about my everyday life.
+ It's divided into three parts.
+ In the first, you need to pack your backpack 
+and leave the house.
+In the second, you need to take the bus.
+And in the third, you need to walk."
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dxoe4v5a2q6pg"
+path="res://.godot/imported/Bed 2 Sheets.obj-5bf1205333536e3feb607f6c365d61dc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Bed 2 Sheets.obj-5bf1205333536e3feb607f6c365d61dc.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Bed 2 Sheets.obj"
+dest_files=["res://.godot/imported/Bed 2 Sheets.obj-5bf1205333536e3feb607f6c365d61dc.mesh", "res://.godot/imported/Bed 2 Sheets.obj-5bf1205333536e3feb607f6c365d61dc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

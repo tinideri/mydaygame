@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://wnhtq43pd488"
+path="res://.godot/imported/Faucet Ac 2 - Base.obj-076e0e6967dd25f9483e4a0c78fdc1bf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Faucet Ac 2 - Base.obj-076e0e6967dd25f9483e4a0c78fdc1bf.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Faucet Ac 2 - Base.obj"
+dest_files=["res://.godot/imported/Faucet Ac 2 - Base.obj-076e0e6967dd25f9483e4a0c78fdc1bf.mesh", "res://.godot/imported/Faucet Ac 2 - Base.obj-076e0e6967dd25f9483e4a0c78fdc1bf.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

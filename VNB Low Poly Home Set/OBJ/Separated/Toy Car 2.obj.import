@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://coskoc0h206o"
+path="res://.godot/imported/Toy Car 2.obj-258b4e1c7bb067e126f8ad0cfe2c10da.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Toy Car 2.obj-258b4e1c7bb067e126f8ad0cfe2c10da.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Toy Car 2.obj"
+dest_files=["res://.godot/imported/Toy Car 2.obj-258b4e1c7bb067e126f8ad0cfe2c10da.mesh", "res://.godot/imported/Toy Car 2.obj-258b4e1c7bb067e126f8ad0cfe2c10da.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bd4iwk2cf5exb"
+path="res://.godot/imported/Knife Simple.obj-ec55d12c86411be3cd1621af4ed106c2.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Knife Simple.obj-ec55d12c86411be3cd1621af4ed106c2.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Knife Simple.obj"
+dest_files=["res://.godot/imported/Knife Simple.obj-ec55d12c86411be3cd1621af4ed106c2.mesh", "res://.godot/imported/Knife Simple.obj-ec55d12c86411be3cd1621af4ed106c2.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

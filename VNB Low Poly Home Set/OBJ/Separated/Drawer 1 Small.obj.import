@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bsdl6x5bgemlg"
+path="res://.godot/imported/Drawer 1 Small.obj-7fa464ae45a572467ea3dd5e5d216281.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Drawer 1 Small.obj-7fa464ae45a572467ea3dd5e5d216281.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Drawer 1 Small.obj"
+dest_files=["res://.godot/imported/Drawer 1 Small.obj-7fa464ae45a572467ea3dd5e5d216281.mesh", "res://.godot/imported/Drawer 1 Small.obj-7fa464ae45a572467ea3dd5e5d216281.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

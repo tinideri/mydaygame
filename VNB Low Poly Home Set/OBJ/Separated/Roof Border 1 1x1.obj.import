@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b16ar3vf8vsw5"
+path="res://.godot/imported/Roof Border 1 1x1.obj-bda1eeed1d66b95f32e47d6395dd6bef.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Roof Border 1 1x1.obj-bda1eeed1d66b95f32e47d6395dd6bef.mesh"]
+
+source_file="res://VNB Low Poly Home Set/OBJ/Separated/Roof Border 1 1x1.obj"
+dest_files=["res://.godot/imported/Roof Border 1 1x1.obj-bda1eeed1d66b95f32e47d6395dd6bef.mesh", "res://.godot/imported/Roof Border 1 1x1.obj-bda1eeed1d66b95f32e47d6395dd6bef.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
